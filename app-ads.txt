@@ -1,0 +1,2 @@
+google.com, pub-1727125738804934, DIRECT, f08c47fec0942fa0
+yandex.com, pub-851214, RESELLER, f5a2307af8134b22
